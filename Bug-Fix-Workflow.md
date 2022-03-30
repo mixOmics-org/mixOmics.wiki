@@ -1,4 +1,4 @@
-This page will outline the workflow of implementing a fix for a bug noted by you or a `mixOmics` user.
+This page will outline the workflow of implementing a fix for a bug noted by you or a `mixOmics` user. Note that there will be similarity to the [Feature Implementation/Enhancement Workflow](https://github.com/mixOmicsTeam/mixOmics/wiki/Feature-Implementation-Enhancement-Workflow).
 
 # Step 1: GitHub Issue
 
