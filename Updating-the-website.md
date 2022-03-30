@@ -54,7 +54,7 @@ Note two exceptions to assigning a parent page:
 
 ## Step 7
 
-In WordPress, navigate to *Appearance/Menus*. On the left, add your new page to the menu and ensure the old one is removed (likely highlighted in red). Move your new page from the bottom of the menu to the same position as the old one. Click "Save Menu" and you're done. Nice one!
+In WordPress, navigate to *Appearance > Menus*. On the left, add your new page to the menu and ensure the old one is removed (likely highlighted in red). Move your new page from the bottom of the menu to the same position as the old one. Click "Save Menu" and you're done. Nice one!
 
 # Updating a figure via WordPress
 
