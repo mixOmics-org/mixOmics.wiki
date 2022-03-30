@@ -4,7 +4,7 @@ This page will outline the workflow of implementing a fix for a bug noted by you
 
 Check that the 'bug' label has been applied and make sure you (or another contributor) has been assigned. Ensure that the issue has been added to the `mixOmics-development` Project and placed in an appropriate column.
 
-## If a user has generated the Issue:
+### If a user has generated the Issue:
 
 The first step is to evaluate the user generated Issue. Check that the description correctly and succinctly outlines the issue. Ensure that there is `reprex` generated code chunk(s) which display what specifically is causing the issue (with the `sessionInfo()` included). While users may have suggestions as to how to fix it, do not take this on face value. The optimal user submitted GitHub Issue looks something like [this](https://github.com/mixOmicsTeam/mixOmics/issues/164).
 
@@ -16,7 +16,7 @@ If the user has neglected the template available, copy the template and fill it 
 
 Then apply the "awaiting-user" label and wait for a reply. Move onto other things in the mean time
 
-## If you have noticed a bug OR pug reported on the [Discourse Forum](https://mixomics-users.discourse.group/):
+### If you have noticed a bug OR pug reported on the [Discourse Forum](https://mixomics-users.discourse.group/):
 
 In this is the case, then you will need to generate a GitHub Issue. _**Follow the template!**_ This most important part of this is producing a `reprex` of the issue. If submitted via the discourse forum and you are unable to reproduce it, make the same requests to the user as listed above.
 
