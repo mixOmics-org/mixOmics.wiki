@@ -1,5 +1,3 @@
-# Initiating an R Project
-
 It will make your life much easier if you set up a `.Rproj` file. This gives you access to the "Build" tab within RStudio and integrates the Git framework to your local version of the `mixOmics` package. Here's how to set it up:
 
 1. Clone the `mixOmics` repo to your local machine via the "Code" button on the main page (make sure you are set to the "master" branch).
