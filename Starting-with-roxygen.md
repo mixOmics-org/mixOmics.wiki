@@ -1,8 +1,6 @@
-# Roxygen
-
 `roxygen` is the package we use to automate the formatting of our documentation package-wide. As described in Step 7 of the [General Workflow](https://github.com/mixOmicsTeam/mixOmics/wiki/General-Workflow), you adjust the comments above each function. `roxygen` then takes these comments and formats them nicely into `.Rd` (or R documentation) files. 
 
-## Initiating roxygen
+# Initiating roxygen
 
 When you set up your `.Rproj` file, you will have access to Build > Configure Build Tools in RStudio. Open this up and make sure the following check box is filled:
 
@@ -14,11 +12,11 @@ Then click "Configure" and ensure the pop up window looks something like:
 
 
 
-## Understanding the roxygen format
+# Understanding the roxygen format
 Read [here](https://cran.r-project.org/web/packages/roxygen2/vignettes/rd.html) for detailed info on how roxygen works. However, to explain the basics, lets use an example. Open the `auroc.R` file in `/mixOmics/R` and type `?auroc` into the RStudio console. Lets work our way down the `auroc.R` file and see how its turned into the documentation:
 
 
-### Title
+## Title
 
 The first line will be the title of the documentation and is a very basic outline of what the function is used for.
 
@@ -27,9 +25,7 @@ The first line will be the title of the documentation and is a very basic outlin
 #' curves for supervised classification
 ```
 
-![image](https://user-images.githubusercontent.com/60872845/160744088-a6c575c3-6d2a-4cae-9283-69d62f3748c9.png)
-
-### Description
+## Description
 
 The next paragraph will be used to fill out the "Description" section of documentation.
 
@@ -38,9 +34,7 @@ The next paragraph will be used to fill out the "Description" section of documen
 #' mint.s/plsda and block.plsda, block.splsda or wrapper.sgccda functions.
 ```
 
-![image](https://user-images.githubusercontent.com/60872845/160744128-0fd0a55c-ab7c-407e-bbe8-ffe49a9c16a3.png)
-
-### Details
+## Details
 
 The text from this point until `roxygen` identifies the `@aliases` tag will be used to fill the "Details" section. This section outlines some of the behind the scenes methodology of the function. It also clarifies the usage of some parameters
 
@@ -51,9 +45,7 @@ The text from this point until `roxygen` identifies the `@aliases` tag will be u
  ............
 ```
 
-![image](https://user-images.githubusercontent.com/60872845/160744064-ce0109b4-2993-4ac8-92af-95d6af273043.png)
-
-### Usage
+## Usage
 
 The `@aliases` tag is used to define the "Usage" section. This section shows what input objects the function can take and how parameter defaults vary when different input objects are used. For instance, note the presence of the `roc.study` parameter in the `mint.plsda` usage compared to the normal `plsda` usage.
 
@@ -62,9 +54,7 @@ The `@aliases` tag is used to define the "Usage" section. This section shows wha
 #' auroc.mint.splsda auroc.sgccda
 ```
 
-![image](https://user-images.githubusercontent.com/60872845/160744282-42e0477e-addb-466f-9fc5-491214a1deca.png)
-
-### Arguments
+## Arguments
 
 When `roxygen` finds the `@param` tag, it knows to use these to define the input arguments to the function.
 
@@ -77,10 +67,21 @@ When `roxygen` finds the `@param` tag, it knows to use these to define the input
 ...........
 ```
 
-![image](https://user-images.githubusercontent.com/60872845/160745686-cac51c50-d8e9-4447-b7bb-f415968b90f9.png)
+## Return
 
-### Return
+This section outlines what the output object contains and how it is structured. If the output is is a list, you will see numerous `\{item}` calls defining each component of that list.
 
 ```
+@return Depending on the type of object used, a list that contains: The AUC
+#' and Wilcoxon test pvalue for each 'one vs other' classes comparison
+#' performed, either per component (splsda, plsda, mint.plsda, mint.splsda), or
+#' per block and per component (wrapper.sgccda, block.plsda, blocksplsda).
+```
 
+## Examples
+
+This tag makes reference to a specific `R` file which contains code to be shown as an example of the function's usage. If you want to adjust the examples, navigate to this file and adjust it accordingly.
+
+```
+#' @example ./examples/auroc-examples.R
 ```
