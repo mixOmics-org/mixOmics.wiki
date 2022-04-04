@@ -1,3 +1,15 @@
+## Test types:
+
+* *basic*
+  * just tests the simplest use case works for ALL possible input objects
+* *parameter*
+  * tests the functionality of a specific parameter (or set of parameters)
+* *edge case*
+  * tests for warnings or odd scenarios
+* *error*
+  * tests that a specific error is raised in the appropriate scenario
+
+
 ## Things to test for:
 
 * names of output ocmponents
