@@ -1,4 +1,4 @@
-"C:/Users/Work/Desktop/mixOmics/tests/ground-truths/.RData"
+"C:/Users/Work/Desktop/mO Work/Test Ground Truths//.RData"
 
 ## Test types:
 
