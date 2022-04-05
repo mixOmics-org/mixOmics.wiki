@@ -4,6 +4,8 @@
 
 * *basic*
   * just tests the simplest use case works for ALL possible input objects
+* *data*
+  * similar to *basic*, but uses different input datasets
 * *parameter*
   * tests the functionality of a specific parameter (or set of parameters)
 * *edge case*
