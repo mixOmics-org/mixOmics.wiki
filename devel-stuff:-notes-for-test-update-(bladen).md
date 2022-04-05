@@ -1,3 +1,5 @@
+"C:/Users/Work/Desktop/mixOmics/tests/ground-truths/.RData"
+
 ## Test types:
 
 * *basic*
