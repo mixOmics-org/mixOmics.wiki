@@ -12,15 +12,6 @@
   * tests that a specific error is raised in the appropriate scenario
 
 
-## Things to test for:
-
-* names of output ocmponents
-* dimensions of output
-* test full dataframes numerically (explore this a bit)
-* test pass through of input parameters
-* test type of output components
-* test when certain errors should be raised
-
 ## What do we already have:
 
 * `auroc`
