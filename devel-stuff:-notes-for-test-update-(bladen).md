@@ -1,5 +1,3 @@
-"C:/Users/Work/Desktop/mO Work/Test Ground Truths//.RData"
-
 ## Test types:
 
 * *basic*
