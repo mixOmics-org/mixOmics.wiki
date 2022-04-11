@@ -8,7 +8,7 @@
   * similar to *basic*, but uses different input datasets
 * *parameter*
   * tests the functionality of a specific parameter (or set of parameters)
-* *edge case*
+* *edge.case*
   * tests for warnings or odd scenarios
 * *error*
   * tests that a specific error is raised in the appropriate scenario
