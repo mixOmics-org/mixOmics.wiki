@@ -11,24 +11,16 @@
 * *error*
   * tests that a specific error is raised in the appropriate scenario
 
-
-## What do we already have:
+## What has been completed:
 
 * `auroc`
-  * only test for comp auroc values on one dataset
-  * different parameters, different datasets, test for more values
 * `background_predict`
-  * only test one dataset and only test two numerical values. 
-  * different parameters, different datasets, test for more values
 * `cim`
-  * tests for matricies, rcc, spca, spls (x2) and multilevel. two datasets. fairly sufficient for now
-  * could maybe test with a variety of different parameters
 * `circosPlot`
-  * two datasets, only test that circos "works" (tests output is of matrix type)
-  * check different parameter usage and wider range of numerical testing
 * `diablo`
-  * wide range of tests but only one dataset. small number of numerical values evaluated 
-  * different parameters, another dataset
+
+## What do we already have that needs to be updated:
+
 * `internals-.get-pch`
   * doesn't use any mixOmics datasets
   * explore different parameters and error states
