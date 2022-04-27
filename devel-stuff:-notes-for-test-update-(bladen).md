@@ -17,7 +17,8 @@
 * `background_predict`
 * `cim`
 * `circosPlot`
-* `diablo`* `network`
+* `diablo`
+* `network`
 * `pca`
 
 ## What do we already have that needs to be updated:
