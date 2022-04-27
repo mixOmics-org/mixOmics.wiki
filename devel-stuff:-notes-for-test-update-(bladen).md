@@ -17,7 +17,8 @@
 * `background_predict`
 * `cim`
 * `circosPlot`
-* `diablo`
+* `diablo`* `network`
+* `pca`
 
 ## What do we already have that needs to be updated:
 
@@ -27,11 +28,6 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `network`
-  * two datasets, only 1 numerical value for each
-  * variety of parameters to be tested
-* `pca`
-  * only one test with one dataset and no numerical values are assessed, a lot of work here
 * `perf.diablo`
   * only one dataset, need to test edge cases (low numbers of repeats/folds - catch errors)\
   * test wider range of the numerical output
