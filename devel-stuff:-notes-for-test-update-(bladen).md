@@ -20,6 +20,8 @@
 * `diablo`
 * `network`
 * `pca`
+* `perf.diablo`
+* `perf.mint.splsda`
 
 ## What do we already have that needs to be updated:
 
@@ -29,11 +31,7 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `perf.diablo`
-  * only one dataset, need to test edge cases (low numbers of repeats/folds - catch errors)\
-  * test wider range of the numerical output
-* `perf.mint.splsda`
-  * only tests `choice.ncomp` and how alpha affects things. much work here
+
 * `plotIndiv`
   * one of the better ones - though only one or two values tested for each case, maybe just a few few parameter tests and any remaining methods (ie `pca`) and expand on how many components each test checks
   * test for `rcc` x2, `(s)pls` x2, `(s)plsda`, `mint.(s)plsda`, `sgcca` x2 and `sgccada` x3
