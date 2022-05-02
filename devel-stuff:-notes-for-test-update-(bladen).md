@@ -35,7 +35,6 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-
 * `plotVar`
   * needs tons of work, only one test
 * `predict`
