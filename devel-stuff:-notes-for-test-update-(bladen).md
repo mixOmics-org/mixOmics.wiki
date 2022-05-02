@@ -22,6 +22,7 @@
 * `pca`
 * `perf.diablo`
 * `perf.mint.splsda`
+* `plotIndiv`
 
 ## What do we already have that needs to be updated:
 
@@ -32,10 +33,7 @@
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
 
-* `plotIndiv`
-  * one of the better ones - though only one or two values tested for each case, maybe just a few few parameter tests and any remaining methods (ie `pca`) and expand on how many components each test checks
-  * test for `rcc` x2, `(s)pls` x2, `(s)plsda`, `mint.(s)plsda`, `sgcca` x2 and `sgccada` x3
-  * 4 datasets
+
 * `plotLoadings`
   * tests `spls`, `splsda`, `block.splsda`, `mint.splsda`. 3 datasets
   * add some more parameter tests + more numerical values
