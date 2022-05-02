@@ -32,8 +32,6 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-
-
 * `plotLoadings`
   * tests `spls`, `splsda`, `block.splsda`, `mint.splsda`. 3 datasets
   * add some more parameter tests + more numerical values
