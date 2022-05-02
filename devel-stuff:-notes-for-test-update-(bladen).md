@@ -14,6 +14,7 @@
 ## What has been completed:
 
 * `auroc`
+  * mint.block.(s)plsda needs test cases once `auroc()` is implemented for these object types
 * `background_predict`
 * `cim`
 * `circosPlot`
@@ -23,6 +24,8 @@
 * `perf.diablo`
 * `perf.mint.splsda`
 * `plotIndiv`
+* `plotLoadings`
+  * due to the nature of PR #180, these test cases have barely been worked on. Once that PR is merged, come back and complete the upgrade of this document
 
 ## What do we already have that needs to be updated:
 
@@ -32,9 +35,7 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `plotLoadings`
-  * tests `spls`, `splsda`, `block.splsda`, `mint.splsda`. 3 datasets
-  * add some more parameter tests + more numerical values
+
 * `plotVar`
   * needs tons of work, only one test
 * `predict`
