@@ -24,6 +24,9 @@
 * `perf.diablo`
 * `perf.mint.splsda`
 * `plotIndiv`
+* `plotLoadings`
+  * once PR #212 is merged, then come back here and add test cases for the `mint.(s)pls` functions
+* `plotVar`
 
 ## What do we already have that needs to be updated:
 
@@ -33,9 +36,6 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `plotLoadings`
-* `plotVar`
-  * needs tons of work, only one test
 * `predict`
   * 4 datasets, `mint.splsda`, `block.splsda`, `pls`, `plsda`
   * add any remaining methods (eg `splsda`) and test for more parameters
