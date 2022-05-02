@@ -58,6 +58,7 @@
 * `block.(s)plsda`
 * `cimDiablo`
 * `ipca`
+  * just realised that I havent included this as a basic type for most plotting functions (eg. `plotLoadings()`, `plotVar()`) - go back and add these
 * `mint.block.(s)pls`
 * `mint.block.(s)plsda`
 * `mint.pca`
