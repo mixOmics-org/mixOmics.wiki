@@ -25,7 +25,7 @@
 * `perf.mint.splsda`
 * `plotIndiv`
 * `plotLoadings`
-  * once PR #212 is merged, then come back here and add test cases for the `mint.(s)pls` functions
+  * once PR #212 is merged, then come back here and add test cases for the `mint.(s)pls` functions, `block` parameter and the errors for `study` parameter
 * `plotVar`
 
 ## What do we already have that needs to be updated:
