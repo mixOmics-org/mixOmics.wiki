@@ -43,7 +43,7 @@
   * only one test (one dataset), no parameter tests
 * `tune.mint.splsda`
   * two tests, one dataset. test more parameters (not just `signif.threshold`)
-* `tune.spls`
+* `tune.spls` - **NOTE CHANGES IN PR #214**
   * one test, one dataset, with/without parallel
   * needs work
 * `tune.splsda`
