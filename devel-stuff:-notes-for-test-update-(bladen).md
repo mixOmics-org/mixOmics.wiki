@@ -27,6 +27,9 @@
 * `plotLoadings`
   * once PR #212 is merged, then come back here and add test cases for the `mint.(s)pls` functions, `block` parameter and the errors for `study` parameter
 * `plotVar`
+  * uncomment all basic `block` test cases, unknown source of error
+* `predict`
+  * uncomment basic `mint.spls` and parameter `multilevel` test cases, unknown source of error
 
 ## What do we already have that needs to be updated:
 
@@ -36,9 +39,6 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `predict`
-  * 4 datasets, `mint.splsda`, `block.splsda`, `pls`, `plsda`
-  * add any remaining methods (eg `splsda`) and test for more parameters
 * `tune.block.splsda`
   * only one test (one dataset), no parameter tests
 * `tune.mint.splsda`
