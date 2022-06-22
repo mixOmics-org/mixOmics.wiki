@@ -31,6 +31,8 @@
   * uncomment all basic `block` test cases, unknown source of error
 * `predict`
   * uncomment basic `mint.spls` and parameter `multilevel` test cases, unknown source of error
+* `tune.block.splsda`
+  * `validation = "loo"` raising weird error. Noted on the project workflow. Uncomment associated test when bug is resolved
 
 ## What do we already have that needs to be updated:
 
@@ -40,8 +42,7 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `tune.block.splsda`
-  * only one test (one dataset), no parameter tests
+
 * `tune.mint.splsda`
   * two tests, one dataset. test more parameters (not just `signif.threshold`)
 * `tune.spls` - **NOTE CHANGES IN PR FOR ISSUE #214**
