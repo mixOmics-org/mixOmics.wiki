@@ -34,7 +34,7 @@
 * `tune.block.splsda`
   * `validation = "loo"` raising weird error. Noted on the project workflow. Uncomment associated test when bug is resolved
   * `dist = c("centroids.dist", "mahalanobis.dist")` raising weird error. Noted on the project workflow. Update the `dist` test to include both distances once resolved
- * in BPPARAM test, warnings are not suppressed for some reason - something to do with `bplapply()`
+  * in BPPARAM test, warnings are not suppressed for some reason - something to do with `bplapply()`
 
 ## What do we already have that needs to be updated:
 
