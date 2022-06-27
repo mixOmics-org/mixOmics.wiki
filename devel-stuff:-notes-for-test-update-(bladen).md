@@ -37,6 +37,7 @@
   * in BPPARAM test, warnings are not suppressed for some reason - something to do with `bplapply()`
 * `tune.mint.splsda`
 
+
 ## What do we already have that needs to be updated:
 
 * `internals-.get-pch`
@@ -45,7 +46,7 @@
 * `internals`
   * tests `.get.ind.colors`,`.are.colors`, `.get.colors`, `.get.character.vector`, `.check_test.keepX` and `.check_ncomp`
   * see if there are more internals to test, explore different datasets with these tests
-* `tune.spls` - **NOTE CHANGES IN PR FOR ISSUE #214**
+* `tune.spls` - **NOTE CHANGES IN PR FOR ISSUE #214, LEAVE THIS FOR NOW**
   * one test, one dataset, with/without parallel
   * needs work
 * `tune.splsda`
