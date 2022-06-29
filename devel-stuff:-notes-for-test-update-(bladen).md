@@ -14,7 +14,7 @@
 ## What has been completed:
 
 * `auroc`
-  * mint.block.(s)plsda needs test cases once `auroc()` is implemented for these object types
+  * mint.block.(s)plsda needs test cases once `auroc()` can be used these object types. A node has been made in the project to address this. 
 * `background_predict`
 * `cim`
   * need to clean this guy up. cant test for `ddr` and `ddc` components as part of the new GT generation system 
