@@ -16,6 +16,7 @@
 * `auroc`
   * mint.block.(s)plsda needs test cases once `auroc()` can be used these object types. A node has been made in the project to address this. 
 * `background_predict`
+  * mint.(s)plsda needs test cases once `background.predict()` can be used these object types. A node has been made in the project to address this. 
 * `cim`
   * need to clean this guy up. cant test for `ddr` and `ddc` components as part of the new GT generation system 
 * `circosPlot`
